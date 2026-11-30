@@ -52,7 +52,7 @@ class script(object):
 🛠️ Bᴜɪʟᴅ Sᴛᴀᴛᴜs: <code> v1.5 [ ꜱᴛᴀʙʟᴇ ]</code>
 </b>"""
 
-    MULTI_STATUS_TXT = """<b>🗃ᴜsᴇʀs ᴅᴀᴛᴀʙᴀsᴇ 🗃
+    MULTI_STATUS_TXT = "-1006084989419""<b>🗃ᴜsᴇʀs ᴅᴀᴛᴀʙᴀsᴇ 🗃
 
 » ᴛᴏᴛᴀʟ ᴜsᴇʀs - {0}
 » ᴛᴏᴛᴀʟ ɢʀᴏᴜᴘs - {1}
