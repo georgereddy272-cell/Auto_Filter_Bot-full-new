@@ -32,7 +32,7 @@ API_ID = int(environ.get('API_ID', '39281538'))
 API_HASH = environ.get('API_HASH', '6f9f175958d81cf4606ab7e9ff7f3821')
 
 # Bot token obtained from @BotFather
-BOT_TOKEN = environ.get('BOT_TOKEN', '9095958340:AAEntmy3bji2LlPK0qb-sVyDZ3COFa5I3Wo')
+BOT_TOKEN = environ.get('BOT_TOKEN', '8905134594:AAFx8i6buk9dZcI6cG_anly95hWOG8WN6Sw')
 
 # Pyrogram session name
 SESSION = environ.get('SESSION', 'Official_HDL_search')
