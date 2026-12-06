@@ -123,7 +123,6 @@ DELETE_TIME = int(environ.get("DELETE_TIME", "300"))              # Auto-delete 
 MAX_LIST_ELM = int(environ.get("MAX_LIST_ELM") or 10) or None     # Search list items per page
 MAX_B_TN = environ.get("MAX_B_TN", "5")                           # Max buttons per row
 
-
 # Feature Toggles
 AUTO_FFILTER = is_enabled(environ.get('AUTO_FFILTER', "True"), True)
 AUTO_DELETE = is_enabled(environ.get('AUTO_DELETE', "True"), True)
